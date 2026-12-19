@@ -1,6 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#711a20"><meta name="description" content="Create beautiful, exact-text Christian devotional graphics."><link rel="manifest" href="manifest.webmanifest"><title>Devotion Creator</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Cormorant+Garamond:wght@400;700&family=EB+Garamond:wght@400;700&family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;700&family=Lora:wght@400;700&family=Merriweather:wght@400;700&family=Crimson+Text:wght@400;700&family=Spectral:wght@400;700&family=Alegreya:wght@400;700&family=DM+Serif+Display:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Montserrat:wght@400;700&family=Inter:wght@400;700&family=Oswald:wght@400;700&family=Raleway:wght@400;700&family=Nunito:wght@400;700&family=Roboto+Slab:wght@400;700&family=Source+Sans+3:wght@400;700&family=Caveat:wght@400;700&family=Great+Vibes:wght@400;700&family=Dancing+Script:wght@400;700&family=Pacifico:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet"><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#302b27;background:#f4efe7}*{box-sizing:border-box}body{margin:0}.top{background:#711a20;color:white;padding:22px 20px}.top div{max-width:1100px;margin:auto}.top h1{margin:0;font-family:Georgia,serif;font-size:32px}.top p{margin:5px 0 0;color:#f2dedb}.layout{max-width:1100px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:minmax(300px,440px) minmax(300px,1fr);gap:22px}.panel{background:#fff;border:1px solid #e3d9cb;border-radius:14px;padding:20px;box-shadow:0 4px 18px #33220b0d}h2{font-size:20px;margin:0 0 15px}label{display:block;font-weight:700;margin:15px 0 6px}input,textarea,select{font:inherit;width:100%;border:1px solid #cbbfb2;border-radius:8px;padding:11px;background:#fffdfa;color:#302b27}textarea{resize:vertical;min-height:100px}#scripture,#commentary{min-height:160px}input:focus,textarea:focus,select:focus{outline:2px solid #9a5655;outline-offset:1px}.hint{font-size:12px;color:#6e655c;margin-top:5px}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}button{font:inherit;border:0;border-radius:9px;padding:11px 15px;cursor:pointer;font-weight:700;background:#711a20;color:white}button.secondary{background:#e9e0d4;color:#3c3029}button:disabled{opacity:.5;cursor:not-allowed}.preview{position:sticky;top:16px;align-self:start}.preview img{display:block;width:100%;max-width:490px;margin:0 auto;border:1px solid #e4d8c8;box-shadow:0 4px 18px #0002}.status{min-height:22px;font-size:13px;color:#645b52;margin-top:12px}.settings{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}.settings label{margin:0;font-weight:500}.settings input[type=number]{width:80px}.option{display:flex;align-items:center;gap:10px;margin-top:17px;padding:12px;border:1px solid #e3d9cb;border-radius:10px;background:#faf5ed}.option input{width:20px;height:20px;accent-color:#711a20}.option label{margin:0;font-weight:700}.option .hint{margin:2px 0 0}.foot{text-align:center;color:#6e655c;font-size:12px;padding:20px}@media(max-width:760px){.layout{grid-template-columns:1fr}.preview{position:static}.top h1{font-size:27px}}
-.custom-title{margin:26px 0 6px;padding-top:14px;border-top:1px solid #e8ded2}.control-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.control-grid input,.control-grid select{min-width:0}.control-grid input[type=color]{height:46px;padding:3px}.color-pair{display:flex;gap:8px;align-items:center}.color-pair input[type=color]{width:56px;flex:none}.color-pair input[type=text]{min-width:0;flex:1;font-family:ui-monospace,monospace;text-transform:uppercase}.control-grid input[type=range]{padding:4px 0}.control-grid input[type=file]{font-size:12px;padding:8px}.control-grid label{font-size:13px}.option{margin-bottom:10px}@media(max-width:440px){.control-grid{grid-template-columns:1fr}}.rich-toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:7px 0 15px}.rich-toolbar button{background:#efe6df;color:#621b26;border:1px solid #c7b7ad;padding:7px 11px;min-width:40px;border-radius:7px;font-size:17px}.rich-toolbar small{font-size:11px;color:#62544c;flex-basis:100%}.rich-toolbar button:focus-visible{outline:2px solid #711a20}.share-fields{margin:14px 0;padding:12px;border:1px solid #e0d6cc;border-radius:9px;background:#fffaf3}.share-fields .buttons{margin-top:9px}.share-fields .hint{margin:7px 0;font-size:12px}.label-mode #imageControls,.label-mode .preview{display:none}.label-mode .layout{display:block;max-width:720px}#labelResult{font-weight:bold;color:#711a20}</style></head><body><header class="top"><div><h1>✝ Devotion Creator</h1><p>Your customizable devotional image studio · v17.1</p></div></header><main class="layout"><section class="panel"><label for="templateMode">Template or tool</label><select id="templateMode"><option value="devotion">Devotion</option><option value="prayer">Prayer Post</option><option value="confession">Confession Post</option><option value="labels">Shipping Labels</option></select>
+.custom-title{margin:26px 0 6px;padding-top:14px;border-top:1px solid #e8ded2}.control-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.control-grid input,.control-grid select{min-width:0}.control-grid input[type=color]{height:46px;padding:3px}.color-pair{display:flex;gap:8px;align-items:center}.color-pair input[type=color]{width:56px;flex:none}.color-pair input[type=text]{min-width:0;flex:1;font-family:ui-monospace,monospace;text-transform:uppercase}.control-grid input[type=range]{padding:4px 0}.control-grid input[type=file]{font-size:12px;padding:8px}.control-grid label{font-size:13px}.option{margin-bottom:10px}@media(max-width:440px){.control-grid{grid-template-columns:1fr}}.rich-toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:7px 0 15px}.rich-toolbar button{background:#efe6df;color:#621b26;border:1px solid #c7b7ad;padding:7px 11px;min-width:40px;border-radius:7px;font-size:17px}.rich-toolbar small{font-size:11px;color:#62544c;flex-basis:100%}.rich-toolbar button:focus-visible{outline:2px solid #711a20}.share-fields{margin:14px 0;padding:12px;border:1px solid #e0d6cc;border-radius:9px;background:#fffaf3}.share-fields .buttons{margin-top:9px}.share-fields .hint{margin:7px 0;font-size:12px}.label-mode #imageControls,.label-mode .preview{display:none}.label-mode .layout{display:block;max-width:720px}#labelResult{font-weight:bold;color:#711a20}</style></head><body><header class="top"><div><h1>✝ Devotion Creator</h1><p>Your customizable devotional image studio · v18</p></div></header><main class="layout"><section class="panel"><label for="templateMode">Template or tool</label><select id="templateMode"><option value="devotion">Devotion</option><option value="prayer">Prayer Post</option><option value="confession">Confession Post</option><option value="labels">Shipping Labels</option><option value="jumble">Word Jumble Booklet</option></select>
+<div id="jumbleFields" hidden><h2>Word Jumble Booklet</h2><p>Choose four single-page PDFs in reading order.</p><label for="puzzle1">Puzzle 1 · Front cover</label><input type="file" id="puzzle1" accept=".pdf,application/pdf"><label for="puzzle2">Puzzle 2 · Inside left</label><input type="file" id="puzzle2" accept=".pdf,application/pdf"><label for="puzzle3">Puzzle 3 · Inside right</label><input type="file" id="puzzle3" accept=".pdf,application/pdf"><label for="puzzle4">Puzzle 4 · Back cover</label><input type="file" id="puzzle4" accept=".pdf,application/pdf">
+<button type="button" id="makeBooklet" disabled>Create booklet PDF</button>
+<p id="bookStatus" role="status"></p><a id="bookResult" hidden download="Word_Jumble_Booklet.pdf">Download booklet PDF</a>
+<p class="hint">Print on US Letter in landscape at Actual Size, double-sided, flip on short edge. Fold the sheet in half.</p></div>
 <div id="labelFields" hidden><h2>Shipping Labels</h2><label for="labelFiles">Choose label PDFs</label>
 <input type="file" id="labelFiles" multiple accept=".pdf,application/pdf">
 <p class="hint">Choose PDFs with one label per source page. Each label prints at 75% size, two per landscape US Letter sheet. Files stay on this device.</p>
@@ -183,7 +187,7 @@ for(const [picker,hex] of colorPairs){
  el(hex).addEventListener('blur',()=>{const value=el(hex).value.trim();if(!/^#[0-9a-fA-F]{6}$/.test(value))el(hex).value=el(picker).value.toUpperCase();});
 }
 async function redrawWithFonts(){const t=el('titleFont').value,b=el('bodyFont').value;try{await Promise.all([document.fonts.load('700 24px '+family(t)),document.fonts.load('400 24px '+family(b))]);}catch(e){}draw();}
-function switchTemplate(){const mode=el('templateMode').value;document.body.classList.toggle('label-mode',mode==='labels');el('labelFields').hidden=mode!=='labels';el('prayerFields').style.display=mode==='prayer'?'block':'none';el('confessionFields').style.display=mode==='confession'?'block':'none';el('devotionFields').style.display=mode==='devotion'?'block':'none';draw();}
+function switchTemplate(){const mode=el('templateMode').value;document.body.classList.toggle('label-mode',mode==='labels'||mode==='jumble');el('jumbleFields').hidden=mode!=='jumble';el('labelFields').hidden=mode!=='labels';el('prayerFields').style.display=mode==='prayer'?'block':'none';el('confessionFields').style.display=mode==='confession'?'block':'none';el('devotionFields').style.display=mode==='devotion'?'block':'none';draw();}
 el('templateMode').addEventListener('change',switchTemplate);
 for(const id of ['prayerDate','prayerText','confessionBody','confessionReference'])el(id).addEventListener('input',draw);
 document.querySelectorAll('.rich-toolbar').forEach(toolbar=>{
@@ -645,6 +649,61 @@ createButton.addEventListener('click', async () => {
   } finally {
     picker.disabled = false;
     createButton.disabled = !picker.files.length;
+  }
+});
+
+const book = document.querySelector('#jumbleFields');
+const slots = [...book.querySelectorAll('input')];
+const make = book.querySelector('button');
+const link = book.querySelector('a');
+const feedback = book.querySelector('[role=status]');
+function resetBooklet() {
+  if (link.hasAttribute('href')) URL.revokeObjectURL(link.href);
+  link.removeAttribute('href');
+  link.hidden = true;
+  feedback.textContent = '';
+  make.disabled = slots.some(input => !input.files.length);
+}
+book.addEventListener('change', resetBooklet);
+make.addEventListener('click', async () => {
+  resetBooklet();
+  make.disabled = true;
+  slots.forEach(input => input.disabled = true);
+  let current = '';
+  try {
+    const {PDFDocument, degrees} = await import(labelModule('writer'));
+    const output = await PDFDocument.create();
+    for (const pair of [[3, 0], [1, 2]]) {
+      const side = output.addPage([792, 612]);
+      for (const [column, index] of pair.entries()) {
+        const file = slots[index].files[0];
+        current = 'Puzzle ' + (index + 1) + ' (' + file.name + ')';
+        feedback.textContent = 'Preparing ' + current + '…';
+        const source = await PDFDocument.load(await file.arrayBuffer());
+        if (source.getPageCount() !== 1) throw new Error('Choose a single-page PDF.');
+        const page = source.getPage(0);
+        if (!page.node.Contents()) continue;
+        const {x,y,width,height} = page.getCropBox();
+        const embedded = await output.embedPage(page, {left:x,bottom:y,right:x+width,top:y+height});
+        const angle = (page.getRotation().angle % 360 + 360) % 360;
+        const w = angle % 180 ? height : width;
+        const h = angle % 180 ? width : height;
+        const scale = Math.min(372/w, 588/h);
+        side.drawPage(embedded, {
+          x: column*396 + (396-w*scale)/2 + ([180,270].includes(angle) ? w*scale : 0),
+          y: (612-h*scale)/2 + ([90,180].includes(angle) ? h*scale : 0),
+          xScale:scale, yScale:scale, rotate:degrees(-angle)
+        });
+      }
+    }
+    link.href = URL.createObjectURL(new Blob([await output.save()], {type:'application/pdf'}));
+    link.hidden = false;
+    feedback.textContent = 'Your two-sided booklet is ready.';
+  } catch (error) {
+    feedback.textContent = current + ' — ' + error.message;
+  } finally {
+    slots.forEach(input => input.disabled = false);
+    make.disabled = false;
   }
 });
 
